@@ -1,0 +1,7 @@
+{
+  "name": "SalonOS Dhaka",
+  "description": "A localized salon operating system for Dhaka featuring a Staff Terminal simulator and an Owner Command Center for analytics, anti-theft (Churi) monitoring, and payroll.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
